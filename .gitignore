@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Browser profile & runtime artifacts
+chrome_profile/
+screenshots/
+pdfs/
+processed_dcs/
+
+# Logs & debug dumps
+*.log
+*_debug.html
+login_page_dump.html
+inspect_permits_dom.html
+inspect_screenshot.png
+python_path.txt
+
+# Generated / temporary data files
+temp_*
+*.pdf
+*.xlsx
